@@ -83,8 +83,8 @@ export default function Home() {
           title="ABOUT ME"
           subtitle="SOME INFOS"
         />
-        <div className="flex flex-col md:flex-row space-b">
-          <p className={`${baiJamjuree.className} text-[#A6D4DD] text-2xl flex-1 ml-10`}>
+        <div className="flex flex-col md:flex-row space-b m-10">
+          <p className={`${baiJamjuree.className} text-[#A6D4DD] text-2xl flex-1`}>
 
             Hello, I am <span className="font-extrabold">Dylan Monteneri</span>.
             <br /><br />
@@ -95,6 +95,14 @@ export default function Home() {
           </p>
           <p className="flex-1"></p>
         </div>
+        <a
+          href="/attachments/CV-MonteneriDylan.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="transition-colors text-[#A6D4DD] hover:text-[#DE424A] ml-10 mt-10 border-2 hover:bg-black p-3 text-2xl"
+        >
+          My CV ↗
+        </a>
 
       </section>
 
