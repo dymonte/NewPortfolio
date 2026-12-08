@@ -103,8 +103,8 @@ export default function ProjectCarousel() {
         <button
           type="button"
           onClick={() => emblaApi?.scrollPrev()}
-          aria-label="Projet précédent"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-2xl text-current/60 transition hover:bg-current/5 hover:text-current"
+          aria-label="Previous project"
+          className="flex h-10 w-10 items-center justify-center rounded-full text-2xl text-[#A6D4DD]/60 transition hover:bg-[#A6D4DD]/5 hover:text-[#A6D4DD]"
         >
           ‹
         </button>
@@ -112,8 +112,8 @@ export default function ProjectCarousel() {
         <button
           type="button"
           onClick={() => emblaApi?.scrollNext()}
-          aria-label="Projet suivant"
-          className="flex h-10 w-10 items-center justify-center rounded-full text-2xl text-current/60 transition hover:bg-current/5 hover:text-current"
+          aria-label="Next Project"
+          className="flex h-10 w-10 items-center justify-center rounded-full text-2xl text-[#A6D4DD]/60 transition hover:bg-[#A6D4DD]/5 hover:text-[#A6D4DD]"
         >
           ›
         </button>
