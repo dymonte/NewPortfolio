@@ -220,4 +220,28 @@ export const projects: Project[] = [
             },
         ],
     },
+    {
+        title: 'Space Invaders',
+        category: 'University Project - Assembly',
+        image: '/images/RISCV.png',
+        description:
+            'A space invaders like written in RISC-V using RARS.',
+        links: [
+            {
+                url: 'https://github.com/dymonte/AssemblySpaceInvaders',
+                name: 'GitHub',
+                message: 'Source code of the game',
+            },
+        ],
+        techno: [
+            {
+                name: 'RISC-V',
+                link: 'https://riscv.org/',
+            },
+            {
+                name: 'RARS',
+                link: 'https://github.com/thethirdone/rars'
+            }
+        ],
+    },
 ];
