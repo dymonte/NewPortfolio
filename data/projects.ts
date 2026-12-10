@@ -244,4 +244,24 @@ export const projects: Project[] = [
             }
         ],
     },
+    {
+        title: 'Aimy',
+        category: 'Personal Project - Godot2D',
+        image: '/images/Aimy.png',
+        description:
+            'A basic game to train your aim made on Godot with special targets and events',
+        links: [
+            {
+                url: 'https://github.com/dymonte/aimy',
+                name: 'GitHub',
+                message: 'Source code of the game',
+            },
+        ],
+        techno: [
+            {
+                name: 'Godot (2D)',
+                link: 'https://godotengine.org/',
+            },
+        ],
+    },
 ];
