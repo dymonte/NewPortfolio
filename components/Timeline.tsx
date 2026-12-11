@@ -57,7 +57,6 @@ export default function Timeline() {
 
   return (
     <section className="w-full space-y-6 px-6 py-6 sm:px-30">
-      {/* Navigation de la chronologie */}
       <div className="flex w-full items-center">
         {steps.map((step, index) => (
           <div
@@ -87,7 +86,6 @@ export default function Timeline() {
         ))}
       </div>
 
-      {/* Contenu de l'étape active */}
       <div aria-live="polite" key={activeIndex}>
         <p className={`${baiJamjuree.className} mb-1 text-sm text-[#9abfc4]`}>
           {activeStep.period}

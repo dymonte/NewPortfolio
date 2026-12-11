@@ -192,6 +192,11 @@ export const projects: Project[] = [
             'A project for groups of 7 people consisting of adapting a board game into a video game with multiplayer functionality.\n' +
             'My part of the work was focused on the ',
         links: [
+            {
+                url: 'https://www.figma.com/design/jsVyHGhAyInx9jesZOxsps/Main-Board?node-id=1003-1494&t=nWmwaCexJXSphf2X-1',
+                name: 'Figma',
+                message: 'Mockup of the project',
+            },
         ],
         techno: [
             {
